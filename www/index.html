@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Webserv Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🚀 Webserv Test Website</h1>
+        <p class="subtitle">Custom HTTP Server Testing Dashboard</p>
+
+        <div class="card">
+            <h2>HTTP Tests</h2>
+
+            <div class="buttons">
+                <a class="btn get" href="/about.html">GET Request</a>
+                <a class="btn post" href="/upload.html">POST Upload</a>
+                <a class="btn cgi php " href="/file.php">CGI GET PHP</a>
+                <a class="btn cgi python " href="/file.py">CGI GET PYTHON</a>
+                <a class="btn redirect" href="/redirect.html">Redirect</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Cookies</h2>
+            <button class="btn cookie" onclick="setCookie()">Set Cookie</button>
+            <button class="btn cookie" onclick="showCookie()">Show Cookie</button>
+            <p id="cookie-output"></p>
+        </div>
+
+        <footer>
+            <p>Webserv Project • HTTP / CGI / Cookies / Upload</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

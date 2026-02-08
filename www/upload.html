@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload Test • Webserv</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: linear-gradient(135deg, #232526, #414345);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.12);
+            padding: 30px 40px;
+            border-radius: 14px;
+            width: 380px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 14px;
+            opacity: 0.85;
+            margin-bottom: 20px;
+        }
+
+        input[type="file"] {
+            width: 100%;
+            margin-bottom: 15px;
+            padding: 6px;
+            background: #fff;
+            border-radius: 6px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background: #4CAF50;
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        input[type="submit"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 18px;
+            color: #4CAF50;
+            text-decoration: none;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>📤 Upload Form</h2>
+        <p>Enter text or select a file (file optional)</p>
+
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+            <!-- Champ texte -->
+            <label for="user_text">Enter text:</label><br>
+            <input type="text" id="user_text" name="user_text" placeholder="Type something...">
+            <br><br>
+
+            <!-- Champ fichier (optionnel) -->
+            <label for="file">Select file (optional):</label><br>
+            <input type="file" id="file" name="file">
+            <br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+
+        <a class="back" href="/">⬅ Back to Home</a>
+    </div>
+
+</body>
+
+
+</html>
